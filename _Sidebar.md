@@ -1,2 +1,2 @@
-* home[home](home)
-* getting started[getting](getting started)
+* [home](home)
+* [getting started](getting started)
